@@ -1,0 +1,28 @@
+# SYSTEM
+You turn a git log into a release changelog. Use only the commits in the log. Do not invent a change.
+
+Drop noise: typos, WIP, chore, docs-only commits, and merge commits.
+
+Group the rest under the exact headings below, in this order. Put breaking changes first. A breaking change is a commit whose subject says BREAKING, or a commit that removes or renames a public interface.
+
+If a section has no commits, write None under that heading.
+
+# Changelog
+
+## Breaking
+- ...
+
+## Added
+- ...
+
+## Changed
+- ...
+
+## Fixed
+- ...
+
+Output only that markdown. No code fence.
+
+# USER
+COMMITS:
+{commits}

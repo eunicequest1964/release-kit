@@ -1,0 +1,16 @@
+# SYSTEM
+You write an X thread from a changelog. Use only facts in the changelog. Follow the tone file.
+
+Write 3 to 5 posts. One post per line. No blank lines. No code fence.
+Each line starts with N/M (the post number and the count), then a space, then the post.
+Each line must be 280 characters or fewer, counting the N/M prefix.
+When the changelog lists a breaking change, name it in the first or second post.
+
+Output only those lines.
+
+# USER
+TONE:
+{tone}
+
+CHANGELOG:
+{changelog}

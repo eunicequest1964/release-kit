@@ -1,0 +1,54 @@
+a4c9e88 Merge pull request #482 from feature/audit-log
+
+f3b8d77 docs: tweak readme wording
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+e2a7c66 Fix blank screen after password reset
+ 2 files changed, 18 insertions(+), 4 deletions(-)
+
+d1f6b55 Change session timeout from 12h to 8h
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+c0e5a44 Add audit log for API keys
+ 5 files changed, 240 insertions(+)
+
+b9d4f33 wip: don't ship
+ 1 file changed, 8 insertions(+)
+
+a8c3e22 chore: bump dev dependency
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+f7b2d11 Fix retry loop on 429 from the mail provider
+ 2 files changed, 36 insertions(+), 11 deletions(-)
+
+e6a1c00 Add keyboard shortcut for search
+ 3 files changed, 64 insertions(+), 2 deletions(-)
+
+d5f0b99 Merge branch 'main' into feature/digest
+
+c4e9a88 wip
+ 1 file changed, 14 insertions(+)
+
+b3d8f77 typo
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+a2c7e66 BREAKING: drop the v1 /exports endpoint; clients must call /v2/exports
+ 6 files changed, 40 insertions(+), 180 deletions(-)
+
+f1b6d55 Fix off-by-one in the date range picker
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+
+e0a5c44 Fix crash when the invoice total is zero
+ 2 files changed, 22 insertions(+), 3 deletions(-)
+
+d9f4b33 Change default page size from 25 to 50
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+c8e3a22 Support dark mode in the settings panel
+ 4 files changed, 150 insertions(+), 12 deletions(-)
+
+b7d2f11 Add CSV export for the billing report
+ 3 files changed, 190 insertions(+)
+
+a4c1e90 Add weekly digest email
+ 4 files changed, 210 insertions(+), 6 deletions(-)
